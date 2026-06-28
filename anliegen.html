@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anliegen melden – Grüne Fraktion Bretten</title>
+  <meta name="description" content="Melden Sie ein Bürgeranliegen an die Grüne Fraktion im Gemeinderat Bretten." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Startseite">
+        <span class="brand-mark">G</span>
+        <span class="brand-text"><strong>Grüne Fraktion Bretten</strong><span>Bürgeranliegen</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <a href="index.html">Start</a>
+        <a href="anliegen.html">Anliegen melden</a>
+        <a href="so-funktioniert-es.html">So funktioniert es</a>
+        <a href="kontakt.html">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <div class="section">
+        <p class="kicker">Mitmachen</p>
+        <h1>Anliegen melden</h1>
+        <p class="lead">Beschreiben Sie Ihr Anliegen möglichst konkret. Ihre Angaben werden von der Grünen Fraktion Bretten intern geprüft.</p>
+      </div>
+    </section>
+
+    <section class="section form-shell">
+      <aside>
+        <div class="card">
+          <h2>Hinweise zum Formular</h2>
+          <p>Bitte geben Sie nur Informationen an, die für das Anliegen notwendig sind.</p>
+          <ul>
+            <li>Keine Passwörter oder vertraulichen Daten eintragen.</li>
+            <li>Keine fremden personenbezogenen Daten nennen, wenn es nicht unbedingt nötig ist.</li>
+            <li>Bei akuten Gefahren bitte nicht dieses Formular nutzen.</li>
+          </ul>
+        </div>
+        <div class="notice">
+          <strong>Kein offizielles Verwaltungsportal:</strong><br>
+          Dieses Formular ersetzt keine Meldung an die Stadtverwaltung Bretten und keine rechtliche Beratung.
+        </div>
+      </aside>
+
+      <section class="form-panel">
+        <form name="buergeranliegen" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/danke.html" enctype="multipart/form-data">
+          <input type="hidden" name="form-name" value="buergeranliegen" />
+          <p class="hidden-field"><label>Nicht ausfüllen: <input name="bot-field" /></label></p>
+
+          <div class="form-grid">
+            <div>
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" required autocomplete="name" />
+            </div>
+            <div>
+              <label for="email">E-Mail-Adresse</label>
+              <input id="email" name="email" type="email" required autocomplete="email" />
+            </div>
+
+            <div>
+              <label for="telefon">Telefon <span class="hint">optional</span></label>
+              <input id="telefon" name="telefon" type="tel" autocomplete="tel" />
+            </div>
+            <div>
+              <label for="ortsteil">Ortsteil / Bereich <span class="hint">optional</span></label>
+              <input id="ortsteil" name="ortsteil" type="text" placeholder="z. B. Kernstadt, Diedelsheim, Ruit …" />
+            </div>
+
+            <div class="form-full">
+              <label for="kategorie">Kategorie</label>
+              <select id="kategorie" name="kategorie" required>
+                <option value="">Bitte auswählen</option>
+                <option>Verkehr & Mobilität</option>
+                <option>Radwege</option>
+                <option>Fußwege & Barrierefreiheit</option>
+                <option>ÖPNV</option>
+                <option>Umwelt & Klima</option>
+                <option>Müll & Sauberkeit</option>
+                <option>Lärm</option>
+                <option>Kinder, Jugend & Schule</option>
+                <option>Soziales</option>
+                <option>Stadtentwicklung</option>
+                <option>Kultur & Ehrenamt</option>
+                <option>Sonstiges</option>
+              </select>
+            </div>
+
+            <div class="form-full">
+              <label for="betreff">Betreff</label>
+              <input id="betreff" name="betreff" type="text" required maxlength="120" placeholder="Kurzer Titel Ihres Anliegens" />
+            </div>
+
+            <div class="form-full">
+              <label for="beschreibung">Beschreibung des Anliegens</label>
+              <textarea id="beschreibung" name="beschreibung" required placeholder="Worum geht es? Wo genau ist das Anliegen? Was sollte aus Ihrer Sicht passieren?"></textarea>
+            </div>
+
+            <div class="form-full">
+              <label for="datei">Foto oder Datei <span class="hint">optional, bitte keine sensiblen Daten hochladen</span></label>
+              <input id="datei" name="datei" type="file" accept="image/*,.pdf" />
+            </div>
+
+            <div class="form-full checkbox-row">
+              <input id="kontakt" name="kontaktaufnahme" type="checkbox" value="ja" checked />
+              <label for="kontakt">Die Grüne Fraktion Bretten darf mich bei Rückfragen zu diesem Anliegen kontaktieren.</label>
+            </div>
+
+            <div class="form-full checkbox-row">
+              <input id="datenschutz" name="datenschutz" type="checkbox" value="akzeptiert" required />
+              <label for="datenschutz">Ich habe die <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutzhinweise</a> gelesen und bin mit der Verarbeitung meiner Angaben zur Bearbeitung des Anliegens einverstanden.</label>
+            </div>
+
+            <div class="form-full">
+              <button class="button" type="submit">Anliegen absenden</button>
+              <p class="small-print">Nach dem Absenden erscheint eine Bestätigungsseite. Wenn Sie keine Antwort erhalten, prüfen Sie bitte auch Ihren Spam-Ordner.</p>
+            </div>
+          </div>
+        </form>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><h2>Grüne Fraktion Bretten</h2><p>Bürgeranliegen, Hinweise und Ideen für Bretten.</p></div>
+      <div><h3>Kontakt</h3><p>E-Mail: <a href="mailto:HIER_EMAIL_EINTRAGEN">HIER_EMAIL_EINTRAGEN</a></p></div>
+      <div><h3>Rechtliches</h3><p><a href="impressum.html">Impressum</a><br><a href="datenschutz.html">Datenschutz</a></p></div>
+    </div>
+  </footer>
+</body>
+</html>
